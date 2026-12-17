@@ -1,0 +1,9 @@
+*.npy
+*.csv
+*.npz
+*.parquet
+*.pkl
+__pycache__/
+*.pyc
+.DS_Store
+*.ex5
