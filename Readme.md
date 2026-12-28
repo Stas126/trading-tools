@@ -19,12 +19,7 @@
 - MetaTrader 5 (для экспорта котировок и запуска советников)
 - PyTorch (для модели TCN)
 
-## Установка
 
-```bash
-git clone https://github.com/ВАШ_ЛОГИН/имя-репозитория.git
-cd имя-репозитория
-pip install -r requirements.txt
 Использование
 
     Экспортируйте котировки из MT5: python Fit/ver_30_shadow/1_mt5_to_dataset_csv_m15_h4.py
